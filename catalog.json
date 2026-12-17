@@ -45,6 +45,11 @@
       "id": "en_short_poems",
       "title": "More Kids Poetry",
       "count": 70
+    },
+    {
+      "id": "en_folktales",
+      "title": "World Folk Tales",
+      "count": 65
     }
   ],
   "tracks": [
@@ -4167,6 +4172,526 @@
       "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_32_delamare.mp3",
       "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_32_delamare.txt",
       "size_kb": 535
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_10_oconnor",
+      "title": "10 - Story No. 10 - The Sheep, the Lamb, the Wolf and the Hare",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_10_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_10_oconnor.txt",
+      "size_kb": 3325
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_02_oconnor",
+      "title": "02 - Story No. 02 - The Story of the Tiger and the Man",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_02_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_02_oconnor.txt",
+      "size_kb": 4627
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_03_oconnor",
+      "title": "03 - Story No. 03 - The Story of Good Faith",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_03_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_03_oconnor.txt",
+      "size_kb": 6247
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_01_oconnor",
+      "title": "01 - Story No. 01 - How the Hare Got His Split Lip",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_01_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_01_oconnor.txt",
+      "size_kb": 3395
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_09_oconnor",
+      "title": "09 - Story No. 09 - The Hare and the Lions",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_09_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_09_oconnor.txt",
+      "size_kb": 3724
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_04_oconnor",
+      "title": "04 - Story No. 04 - The Story of the Two Neighbors",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_04_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_04_oconnor.txt",
+      "size_kb": 4874
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_08_oconnor",
+      "title": "08 - Story No. 08 - The Frog and the Crow",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_08_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_08_oconnor.txt",
+      "size_kb": 1933
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_00_oconnor",
+      "title": "00 - Preface",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_00_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_00_oconnor.txt",
+      "size_kb": 3172
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_06_oconnor",
+      "title": "06 - Story No. 06 - The Story of the Foolish Young Mussulman",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_06_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_06_oconnor.txt",
+      "size_kb": 10646
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_05_oconnor",
+      "title": "05 - Story No. 05 - The Story of the Cat and the Mice",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_05_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_05_oconnor.txt",
+      "size_kb": 3390
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_13_oconnor",
+      "title": "13 - Story No. 13 - The Jackals and the Tiger",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_13_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_13_oconnor.txt",
+      "size_kb": 3371
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_12_oconnor",
+      "title": "12 - Story No. 12 - The Mouse's Three Children",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_12_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_12_oconnor.txt",
+      "size_kb": 6560
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_07_oconnor",
+      "title": "07 - Story No. 07 - The Kyang, the Fox, the Wolf and the Hare",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_07_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_07_oconnor.txt",
+      "size_kb": 3631
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_17_oconnor",
+      "title": "17 - Story No. 17 - The Story of the Stone Lion",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_17_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_17_oconnor.txt",
+      "size_kb": 6922
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_20_oconnor",
+      "title": "20 - Story No. 20 - The Story of the Tortoise and the Monkey",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_20_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_20_oconnor.txt",
+      "size_kb": 4517
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_19_oconnor",
+      "title": "19 - Story No. 19 - The Country of the Mice",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_19_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_19_oconnor.txt",
+      "size_kb": 6632
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_18_oconnor",
+      "title": "18 - Story No. 18 - The Story of the Lama's Servant",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_18_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_18_oconnor.txt",
+      "size_kb": 6888
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_22_oconnor",
+      "title": "22 - Story No. 22 - The Story of the Home-bred Boy",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_22_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_22_oconnor.txt",
+      "size_kb": 6581
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_23_oconnor",
+      "title": "23 - Story No. 22 - The Story of the Home-bred Boy (continued)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_23_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_23_oconnor.txt",
+      "size_kb": 5090
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_14_oconnor",
+      "title": "14 - Story No. 14 - The Story of the Three Thieves",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_14_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_14_oconnor.txt",
+      "size_kb": 9373
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_21_oconnor",
+      "title": "21 - Story No. 21 - The Story of Room Bacha and Baki",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_21_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_21_oconnor.txt",
+      "size_kb": 9431
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_04_hawthorne",
+      "title": "04 - After the Story of the Gorgon’s head",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_04_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_04_hawthorne.txt",
+      "size_kb": 1695
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_01_hawthorne",
+      "title": "01 - Introductory to the Gorgon's Head",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_01_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_01_hawthorne.txt",
+      "size_kb": 5074
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_25_oconnor",
+      "title": "25 - Some Verses from Tibetan Love Songs",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_25_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_25_oconnor.txt",
+      "size_kb": 1273
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_15_oconnor",
+      "title": "15 - Story No. 15 - The Story of the Boy with the Deformed Head",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_15_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_15_oconnor.txt",
+      "size_kb": 9147
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_05_hawthorne",
+      "title": "05 - Introductory to the Golden Touch",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_05_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_05_hawthorne.txt",
+      "size_kb": 3036
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_07_hawthorne",
+      "title": "07 - After the Story of the Golden Touch",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_07_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_07_hawthorne.txt",
+      "size_kb": 2548
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_11_oconnor",
+      "title": "11 - Story No. 11 - The Story of How the Hare Made a Fool of the Wolf",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_11_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_11_oconnor.txt",
+      "size_kb": 5984
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_08_hawthorne",
+      "title": "08 - Introductory to the Paradise of Children",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_08_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_08_hawthorne.txt",
+      "size_kb": 2556
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_10_hawthorne",
+      "title": "10 - After the Story of the Paradise of Children",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_10_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_10_hawthorne.txt",
+      "size_kb": 1132
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_14_hawthorne",
+      "title": "14 - After the Story of the Three Golden Apples",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_14_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_14_hawthorne.txt",
+      "size_kb": 2356
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_11_hawthorne",
+      "title": "11 - Introductory to the Three Golden Apples",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_11_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_11_hawthorne.txt",
+      "size_kb": 4790
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_15_hawthorne",
+      "title": "15 - Introductory to the Miraculous Pitcher",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_15_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_15_hawthorne.txt",
+      "size_kb": 2393
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_12_hawthorne",
+      "title": "12 - The Three Golden Apples Part 1",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_12_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_12_hawthorne.txt",
+      "size_kb": 8635
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_18_hawthorne",
+      "title": "18 - After the Story of the Miraculous Pitcher",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_18_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_18_hawthorne.txt",
+      "size_kb": 1195
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_19_hawthorne",
+      "title": "19 - Introductory to the Chimaera",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_19_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_19_hawthorne.txt",
+      "size_kb": 2833
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_20_hawthorne",
+      "title": "20 - The Chimaera Part 1",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_20_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_20_hawthorne.txt",
+      "size_kb": 7500
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_16_hawthorne",
+      "title": "16 - The Miraculous Pitcher Part 1",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_16_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_16_hawthorne.txt",
+      "size_kb": 8001
+    },
+    {
+      "id": "a_wonder_book_vers_2_1810_librivox_wonderbook_22_hawthorne",
+      "title": "22 - After the Story of the Chimaera",
+      "genre": "en_folktales",
+      "audio": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_22_hawthorne.mp3",
+      "text": "en_folktales/a_wonder_book_vers_2_1810_librivox_wonderbook_22_hawthorne.txt",
+      "size_kb": 3517
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_03_chamberlain",
+      "title": "03 - I.b. Tales Accounting for the Origin of All Phenomena (11-20)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_03_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_03_chamberlain.txt",
+      "size_kb": 9543
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_01_chamberlain",
+      "title": "01 - Introductory Material",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_01_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_01_chamberlain.txt",
+      "size_kb": 10872
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_02_chamberlain",
+      "title": "02 - I.a. Tales Accounting for the Origin of All Phenomena (01-10)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_02_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_02_chamberlain.txt",
+      "size_kb": 8031
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_04_chamberlain",
+      "title": "04 - II. Moral Tales (21-27)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_04_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_04_chamberlain.txt",
+      "size_kb": 9110
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_05_chamberlain",
+      "title": "05 - III. Tales of the Panaumbe & Penaumbe Cycle (28-32)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_05_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_05_chamberlain.txt",
+      "size_kb": 6630
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_08_chamberlain",
+      "title": "08 - V. Scraps of Folklore (44-54)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_08_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_08_chamberlain.txt",
+      "size_kb": 4998
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_06_chamberlain",
+      "title": "06 - IV.a. Miscellaneous Tales (33-37)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_06_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_06_chamberlain.txt",
+      "size_kb": 7905
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_00",
+      "title": "00 - Note",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_00.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_00.txt",
+      "size_kb": 948
+    },
+    {
+      "id": "aino_folktales_1708_librivox_ainofolktales_07_chamberlain",
+      "title": "07 - IV.b. Miscellaneous Tales (38-43)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/aino_folktales_1708_librivox_ainofolktales_07_chamberlain.mp3",
+      "text": "en_folktales/aino_folktales_1708_librivox_ainofolktales_07_chamberlain.txt",
+      "size_kb": 9325
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_02",
+      "title": "02 - Chapter 1, Stories from the Northern Sagas, Part 2 How the Queen of the Sky Gave Gifts to Men",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_02.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_02.txt",
+      "size_kb": 3124
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_01",
+      "title": "01 - Chapter 1, Stories from the Northern Sagas, Part 1, The Northmen's Story of How all Things Began",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_01.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_01.txt",
+      "size_kb": 6947
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_03",
+      "title": "03 - Chapter 1, Stories from the Northern Sagas, Part 3 The Dwarfs and the Fairies",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_03.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_03.txt",
+      "size_kb": 4220
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_05",
+      "title": "05 - Chapter 1, Stories from the Northern Sagas, Part 5, How Thor's Hammer was Lost and Found",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_05.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_05.txt",
+      "size_kb": 9085
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_07",
+      "title": "07 - Chapter 1, Stories from the Northern Sagas, Part 7 How the Fenris Wold was Chained",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_07.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_07.txt",
+      "size_kb": 5922
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_08",
+      "title": "08 - Chapter 1, Stories from the Northern Sagas, Part 8 The Story of Balder the Beautiful",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_08.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_08.txt",
+      "size_kb": 8002
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_11",
+      "title": "11 - Chapter 2 The Story of Brunhilda and Siegfried, Part 2 Brunhilda's Sleep Guarded by Loki's Fiery Arm",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_11.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_11.txt",
+      "size_kb": 5799
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_09",
+      "title": "09 - Chapter 1, Stories from the Northern Sagas Part 9 The Wonderful Quern Stones",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_09.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_09.txt",
+      "size_kb": 6067
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_14",
+      "title": "14 - Chapter 3 The Story of Lohengrin Part 1 The Plot Against the Beautiful Elsa of Brabant",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_14.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_14.txt",
+      "size_kb": 5402
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_15",
+      "title": "15 - Chapter 3 The Story of Lohengrin Part 2 The Knights of the Holy Grail",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_15.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_15.txt",
+      "size_kb": 2274
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_13",
+      "title": "13 - Chapter 2 The Story of Brunhilda and Siegfried, Part 4 How Siegfried Finds Brunhilda",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_13.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_13.txt",
+      "size_kb": 5673
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_17",
+      "title": "17 - Chapter 3 The Story of Lohengrin Part 4 Ortruda Plots for Revenge",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_17.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_17.txt",
+      "size_kb": 2616
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_18",
+      "title": "18 - Chapter 3 The Story of Lohengrin Part 5 the Departure of Lohengrin",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_18.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_18.txt",
+      "size_kb": 6568
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_19",
+      "title": "19 - Chapter 3 The Story of Lohengrin Part 6 the Wooing of the Daughter of the King of Ireland",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_19.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_19.txt",
+      "size_kb": 7255
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_10",
+      "title": "10 - Chapter 2 The Story of Brunhilda and Siegfried, Part 1 Brunhilda and the Magic Sword",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_10.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_10.txt",
+      "size_kb": 6058
+    },
+    {
+      "id": "juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_16",
+      "title": "16 - Chapter 3 The Story of Lohengrin Part 3 Lohengrin the Champion of Elsa of Brabant",
+      "genre": "en_folktales",
+      "audio": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_16.mp3",
+      "text": "en_folktales/juniorclassics_vol2_folktalesmyths_1902_librivox_juniorclassicsvol2_16.txt",
+      "size_kb": 6507
+    },
+    {
+      "id": "folk-talesfromtibet_2309_librivox_folktalesfromtibet_24_oconnor",
+      "title": "24 - Story No. 22 - The Story of the Home-bred Boy (continued)",
+      "genre": "en_folktales",
+      "audio": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_24_oconnor.mp3",
+      "text": "en_folktales/folk-talesfromtibet_2309_librivox_folktalesfromtibet_24_oconnor.txt",
+      "size_kb": 2516
     }
   ]
 }

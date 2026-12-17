@@ -25,6 +25,11 @@
       "id": "en_fairy_tales",
       "title": "Classic Fairy Tales",
       "count": 75
+    },
+    {
+      "id": "en_bedtime_stories",
+      "title": "Bedtime & Animal Stories",
+      "count": 75
     }
   ],
   "tracks": [
@@ -1987,6 +1992,606 @@
       "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_20_macmillan.mp3",
       "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_20_macmillan.txt",
       "size_kb": 4590
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_00_burgess",
+      "title": "00 - Preface",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_00_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_00_burgess.txt",
+      "size_kb": 1195
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_11_burgess",
+      "title": "11 - Drummers and Carpenters",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_11_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_11_burgess.txt",
+      "size_kb": 4384
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_06_burgess",
+      "title": "06 - An Old Friend In A New Home",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_06_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_06_burgess.txt",
+      "size_kb": 4798
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_07_burgess",
+      "title": "07 - The Watchman of the Old Orchard",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_07_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_07_burgess.txt",
+      "size_kb": 4549
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_10_burgess",
+      "title": "10 - Redwing and Yellow Wing",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_10_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_10_burgess.txt",
+      "size_kb": 4201
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_09_burgess",
+      "title": "09 - Longbill and Teeter",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_09_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_09_burgess.txt",
+      "size_kb": 4406
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_01_burgess",
+      "title": "01 - Jenny Wren Arrives",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_01_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_01_burgess.txt",
+      "size_kb": 4222
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_03_burgess",
+      "title": "03 - Jenny Has a Good Word for Some Sparrows",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_03_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_03_burgess.txt",
+      "size_kb": 4356
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_08_burgess",
+      "title": "08 - Old Clothes and Old Houses",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_08_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_08_burgess.txt",
+      "size_kb": 4127
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_02_burgess",
+      "title": "02 - The Old Orchard Bully",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_02_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_02_burgess.txt",
+      "size_kb": 4704
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_12_burgess",
+      "title": "12 - Some Unlikely Relatives",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_12_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_12_burgess.txt",
+      "size_kb": 5107
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_16_burgess",
+      "title": "16 - A Robber in the Old Orchard",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_16_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_16_burgess.txt",
+      "size_kb": 4311
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_13_burgess",
+      "title": "13 - More of the Blackbird Family",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_13_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_13_burgess.txt",
+      "size_kb": 4579
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_17_burgess",
+      "title": "17 - More Robbers",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_17_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_17_burgess.txt",
+      "size_kb": 5312
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_19_burgess",
+      "title": "19 - A Maker of Thunder and a Friend in Black",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_19_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_19_burgess.txt",
+      "size_kb": 5830
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_15_burgess",
+      "title": "15 - A Swallow and One Who Isn't",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_15_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_15_burgess.txt",
+      "size_kb": 3986
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_05_burgess",
+      "title": "05 - Peter Learns Something He Hadn't Guessed",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_05_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_05_burgess.txt",
+      "size_kb": 5345
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_14_burgess",
+      "title": "14 - Bob White and Carol the Meadow Lark",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_14_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_14_burgess.txt",
+      "size_kb": 4797
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_21_burgess",
+      "title": "21 - A Fishing Party",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_21_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_21_burgess.txt",
+      "size_kb": 5016
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_18_burgess",
+      "title": "18 - Some Homes in the Green Forest",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_18_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_18_burgess.txt",
+      "size_kb": 4974
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_22_burgess",
+      "title": "22 - Some Feathered Diggers",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_22_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_22_burgess.txt",
+      "size_kb": 6103
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_23_burgess",
+      "title": "23 - Some Big Mouths",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_23_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_23_burgess.txt",
+      "size_kb": 4576
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_24_burgess",
+      "title": "24 - The Warblers Arrive",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_24_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_24_burgess.txt",
+      "size_kb": 4584
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_25_burgess",
+      "title": "25 - Three Cousins Quite Unlike",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_25_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_25_burgess.txt",
+      "size_kb": 4228
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_28_burgess",
+      "title": "28 - Peter Sees Rosebreast And Finds Redcoat",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_28_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_28_burgess.txt",
+      "size_kb": 5952
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_26_burgess",
+      "title": "26 - Peter Gets a Lame Neck",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_26_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_26_burgess.txt",
+      "size_kb": 5343
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_27_burgess",
+      "title": "27 - A New Friend and an Old One",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_27_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_27_burgess.txt",
+      "size_kb": 4370
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_29_burgess",
+      "title": "29 - The Constant Singers",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_29_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_29_burgess.txt",
+      "size_kb": 4597
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_30_burgess",
+      "title": "30 - Jenny Wren's Cousins",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_30_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_30_burgess.txt",
+      "size_kb": 4211
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_20_burgess",
+      "title": "20 - A Fisherman Robbed",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_20_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_20_burgess.txt",
+      "size_kb": 4714
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_31_burgess",
+      "title": "31 - Voice of the Dusk",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_31_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_31_burgess.txt",
+      "size_kb": 4731
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_32_burgess",
+      "title": "32 - Peter Saves a Friend and Learns Something",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_32_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_32_burgess.txt",
+      "size_kb": 4496
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_34_burgess",
+      "title": "34 - Mourner the Dove and Cuckoo",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_34_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_34_burgess.txt",
+      "size_kb": 4695
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_35_burgess",
+      "title": "35 - A Butcher and a Hummer",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_35_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_35_burgess.txt",
+      "size_kb": 4841
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_33_burgess",
+      "title": "33 - A Royal Dresser and a Late Nester",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_33_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_33_burgess.txt",
+      "size_kb": 4535
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_38_burgess",
+      "title": "38 - Honker and Dippy Arrive",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_38_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_38_burgess.txt",
+      "size_kb": 4885
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_36_burgess",
+      "title": "36 - A Stranger and a Dandy",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_36_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_36_burgess.txt",
+      "size_kb": 4050
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_37_burgess",
+      "title": "37 - Farewells and Welcomes",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_37_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_37_burgess.txt",
+      "size_kb": 4449
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_39_burgess",
+      "title": "39 - Peter Discovers Two Old Friends",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_39_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_39_burgess.txt",
+      "size_kb": 4014
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_40_burgess",
+      "title": "40 - Some Merry Seed Eaters",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_40_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_40_burgess.txt",
+      "size_kb": 3640
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_42_burgess",
+      "title": "42 - Peter Learns Something about Spooky",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_42_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_42_burgess.txt",
+      "size_kb": 4074
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_41_burgess",
+      "title": "41 - More Friends Come With the Snow",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_41_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_41_burgess.txt",
+      "size_kb": 4465
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_43_burgess",
+      "title": "43 - Queer Feet and a Queerer Bill",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_43_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_43_burgess.txt",
+      "size_kb": 3776
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_45_burgess",
+      "title": "45 - Peter Sees Two Terrible Feathered Hunters",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_45_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_45_burgess.txt",
+      "size_kb": 5870
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_44_burgess",
+      "title": "44 - More Folks in Red",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_44_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_44_burgess.txt",
+      "size_kb": 3939
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_01_aesop",
+      "title": "01 - The Lion and the Mouse (English)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_01_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_01_aesop.txt",
+      "size_kb": 594
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_04_aesop",
+      "title": "04 - The Ants and the Grasshopper (English)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_04_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_04_aesop.txt",
+      "size_kb": 497
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_02_aesop",
+      "title": "02 - The Lion and the Mouse (Chinese)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_02_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_02_aesop.txt",
+      "size_kb": 782
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_05_aesop",
+      "title": "05 - The Ants and the Grasshopper (Spanish)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_05_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_05_aesop.txt",
+      "size_kb": 620
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_06_aesop",
+      "title": "06 - The Fox and the Grapes (English)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_06_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_06_aesop.txt",
+      "size_kb": 434
+    },
+    {
+      "id": "mmbedtimestories_2606_librivox_mbs_03_aesop",
+      "title": "03 - The Lion and the Mouse (Spanish)",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_03_aesop.mp3",
+      "text": "en_bedtime_stories/mmbedtimestories_2606_librivox_mbs_03_aesop.txt",
+      "size_kb": 1222
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_03_bashford",
+      "title": "03 - THE LITTLE ICE-MEN",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_03_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_03_bashford.txt",
+      "size_kb": 10412
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_02_bashford",
+      "title": "02 - GWENDOLEN",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_02_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_02_bashford.txt",
+      "size_kb": 8907
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_08_bashford",
+      "title": "08 - THE HILL THAT REMEMBERED",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_08_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_08_bashford.txt",
+      "size_kb": 9734
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_05_bashford",
+      "title": "05 - BEARDY NED",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_05_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_05_bashford.txt",
+      "size_kb": 7866
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_09_bashford",
+      "title": "09 - ST UNCUS",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_09_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_09_bashford.txt",
+      "size_kb": 7993
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_07_bashford",
+      "title": "07 - THE IMAGINARY BOY",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_07_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_07_bashford.txt",
+      "size_kb": 8444
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_04_bashford",
+      "title": "04 - UNCLE JOE'S STORY",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_04_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_04_bashford.txt",
+      "size_kb": 8346
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_01_bashford",
+      "title": "01 - MR JUGG",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_01_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_01_bashford.txt",
+      "size_kb": 8830
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_10_bashford",
+      "title": "10 - OLD MOTHER HUBBARD",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_10_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_10_bashford.txt",
+      "size_kb": 8949
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_11_bashford",
+      "title": "11 - MARIAN'S PARTY",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_11_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_11_bashford.txt",
+      "size_kb": 9393
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_06_bashford",
+      "title": "06 - THE MAGIC SONG",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_06_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_06_bashford.txt",
+      "size_kb": 9578
+    },
+    {
+      "id": "burgess_bird_book_0710_librivox_burgessbirdbook_04_burgess",
+      "title": "04 - Chippy, Sweetvoice, and Dotty",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_04_burgess.mp3",
+      "text": "en_bedtime_stories/burgess_bird_book_0710_librivox_burgessbirdbook_04_burgess.txt",
+      "size_kb": 4969
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "00 - Preface",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 2182
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_14_bashford",
+      "title": "14 - THE CHRISTMAS TREE",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_14_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_14_bashford.txt",
+      "size_kb": 6528
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "01 - Jenny Wren Gives Peter Rabbit an Idea",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6172
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "05 - The Squirrels of the Trees",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 7089
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_13_bashford",
+      "title": "13 - THE MOON-BOY'S FRIEND",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_13_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_13_bashford.txt",
+      "size_kb": 8979
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "04 - Chatterer and Happy Jack Join",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6184
+    },
+    {
+      "id": "halfpast_bedtime_pc_librivox_halfpastbedtime_12_bashford",
+      "title": "12 - THE SORROWFUL PICTURE",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_12_bashford.mp3",
+      "text": "en_bedtime_stories/halfpast_bedtime_pc_librivox_halfpastbedtime_12_bashford.txt",
+      "size_kb": 10319
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "03 - More of Peter’s Long-Legged Cousins",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6841
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "07 - Johnny Chuck Joins the Class",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6323
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "06 - Striped Chipmunk and his Cousins",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 7197
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "08 - Whistler and Yap Yap",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6420
+    },
+    {
+      "id": "burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi",
+      "title": "02 - Peter and Jumper go to School",
+      "genre": "en_bedtime_stories",
+      "audio": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.mp3",
+      "text": "en_bedtime_stories/burgessanimalbookforchildrenver2_2404_librivox_burgessanimalbookforchi.txt",
+      "size_kb": 6797
     }
   ]
 }

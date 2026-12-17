@@ -40,6 +40,11 @@
       "id": "en_adventures",
       "title": "Classic Kids Adventures",
       "count": 65
+    },
+    {
+      "id": "en_short_poems",
+      "title": "More Kids Poetry",
+      "count": 70
     }
   ],
   "tracks": [
@@ -3602,6 +3607,566 @@
       "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_26_garis.mp3",
       "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_26_garis.txt",
       "size_kb": 3280
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_28_stevenson",
+      "title": "28 - The Lamplighter",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_28_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_28_stevenson.txt",
+      "size_kb": 654
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_20_stevenson",
+      "title": "20 - Windy Nights",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_20_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_20_stevenson.txt",
+      "size_kb": 548
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_22_stevenson",
+      "title": "22 - Rain",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_22_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_22_stevenson.txt",
+      "size_kb": 415
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_26_stevenson",
+      "title": "26 - The Sun's Travels",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_26_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_26_stevenson.txt",
+      "size_kb": 655
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_19_stevenson",
+      "title": "19 - The Land of Nod",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_19_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_19_stevenson.txt",
+      "size_kb": 535
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_27_stevenson",
+      "title": "27 - Looking-Glass River",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_27_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_27_stevenson.txt",
+      "size_kb": 500
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_23_stevenson",
+      "title": "23 - Foreign Children",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_23_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_23_stevenson.txt",
+      "size_kb": 577
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_25_stevenson",
+      "title": "25 - My Shadow",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_25_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_25_stevenson.txt",
+      "size_kb": 710
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_29_stevenson",
+      "title": "29 - Singing",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_29_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_29_stevenson.txt",
+      "size_kb": 416
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_24_stevenson",
+      "title": "24 - Looking Forward",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_24_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_24_stevenson.txt",
+      "size_kb": 421
+    },
+    {
+      "id": "blue_poetry_book_2207_librivox_bluepoetry_00_lang",
+      "title": "00 - Introduction",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/blue_poetry_book_2207_librivox_bluepoetry_00_lang.mp3",
+      "text": "en_short_poems/blue_poetry_book_2207_librivox_bluepoetry_00_lang.txt",
+      "size_kb": 7278
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_21_stevenson",
+      "title": "21 - Time to Rise",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_21_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_21_stevenson.txt",
+      "size_kb": 450
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_30_stevenson",
+      "title": "30 - Travel",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_30_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_30_stevenson.txt",
+      "size_kb": 1159
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_32_stevenson",
+      "title": "32 - Keepsake Mill",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_32_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_32_stevenson.txt",
+      "size_kb": 845
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_31_stevenson",
+      "title": "31 - My Bed is a Boat",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_31_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_31_stevenson.txt",
+      "size_kb": 582
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_33_stevenson",
+      "title": "33 - The Unseen Playmate",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_33_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_33_stevenson.txt",
+      "size_kb": 948
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_35_stevenson",
+      "title": "35 - The Wind",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_35_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_35_stevenson.txt",
+      "size_kb": 769
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_34_stevenson",
+      "title": "34 - My Ship and I",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_34_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_34_stevenson.txt",
+      "size_kb": 795
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_37_stevenson",
+      "title": "37 - Good and Bad Children",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_37_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_37_stevenson.txt",
+      "size_kb": 698
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_36_stevenson",
+      "title": "36 - A Good Boy",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_36_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_36_stevenson.txt",
+      "size_kb": 615
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_41_stevenson",
+      "title": "41 - Armies in the Fire",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_41_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_41_stevenson.txt",
+      "size_kb": 721
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_39_stevenson",
+      "title": "39 - The Swing",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_39_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_39_stevenson.txt",
+      "size_kb": 636
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_38_stevenson",
+      "title": "38 - Picture-Books in Winter",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_38_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_38_stevenson.txt",
+      "size_kb": 706
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_42_stevenson",
+      "title": "42 - My Kingdom",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_42_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_42_stevenson.txt",
+      "size_kb": 828
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_43_stevenson",
+      "title": "43 - Shadow March",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_43_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_43_stevenson.txt",
+      "size_kb": 691
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_44_stevenson",
+      "title": "44 - Winter-Time",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_44_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_44_stevenson.txt",
+      "size_kb": 644
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_45_stevenson",
+      "title": "45 - The Little Land",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_45_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_45_stevenson.txt",
+      "size_kb": 1400
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_49_stevenson",
+      "title": "49 - The Flowers",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_49_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_49_stevenson.txt",
+      "size_kb": 584
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_47_stevenson",
+      "title": "47 - Night and Day",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_47_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_47_stevenson.txt",
+      "size_kb": 956
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_46_stevenson",
+      "title": "46 - In Port",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_46_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_46_stevenson.txt",
+      "size_kb": 501
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_48_stevenson",
+      "title": "48 - Nest Eggs",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_48_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_48_stevenson.txt",
+      "size_kb": 671
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_40_stevenson",
+      "title": "40 - A Thought",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_40_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_40_stevenson.txt",
+      "size_kb": 307
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_50_stevenson",
+      "title": "50 - From a Railway Carriage",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_50_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_50_stevenson.txt",
+      "size_kb": 588
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_53_stevenson",
+      "title": "53 - The Gardener",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_53_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_53_stevenson.txt",
+      "size_kb": 744
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_52_stevenson",
+      "title": "52 - Block City",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_52_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_52_stevenson.txt",
+      "size_kb": 843
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_51_stevenson",
+      "title": "51 - My Treasures",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_51_stevenson.mp3",
+      "text": "en_short_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_51_stevenson.txt",
+      "size_kb": 669
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_04_delamare",
+      "title": "04 - Old Shellover",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_04_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_04_delamare.txt",
+      "size_kb": 357
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_06_delamare",
+      "title": "06 - The Bandog",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_06_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_06_delamare.txt",
+      "size_kb": 320
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_01_delamare",
+      "title": "01 - The Horseman",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_01_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_01_delamare.txt",
+      "size_kb": 314
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_08_delamare",
+      "title": "08 - The Dunce",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_08_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_08_delamare.txt",
+      "size_kb": 367
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_05_delamare",
+      "title": "05 - Alas, Alack!",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_05_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_05_delamare.txt",
+      "size_kb": 342
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_02_delamare",
+      "title": "02 - Up and Down",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_02_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_02_delamare.txt",
+      "size_kb": 338
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_10_delamare",
+      "title": "10 - Some One",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_10_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_10_delamare.txt",
+      "size_kb": 491
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_11_delamare",
+      "title": "11 - Chicken",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_11_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_11_delamare.txt",
+      "size_kb": 354
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_12_delamare",
+      "title": "12 - Bread and Cherries",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_12_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_12_delamare.txt",
+      "size_kb": 300
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_13_delamare",
+      "title": "13 - Hapless",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_13_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_13_delamare.txt",
+      "size_kb": 398
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_07_delamare",
+      "title": "07 - Jim Jay",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_07_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_07_delamare.txt",
+      "size_kb": 635
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_09_delamare",
+      "title": "09 - I Can't Abear",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_09_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_09_delamare.txt",
+      "size_kb": 358
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_03_delamare",
+      "title": "03 - Mrs. Earth",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_03_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_03_delamare.txt",
+      "size_kb": 417
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_19_delamare",
+      "title": "19 - Hide and Seek",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_19_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_19_delamare.txt",
+      "size_kb": 374
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_24_delamare",
+      "title": "24 - The Cupboard",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_24_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_24_delamare.txt",
+      "size_kb": 506
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_15_delamare",
+      "title": "15 - Miss T.",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_15_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_15_delamare.txt",
+      "size_kb": 414
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_23_delamare",
+      "title": "23 - Mima",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_23_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_23_delamare.txt",
+      "size_kb": 326
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_20_delamare",
+      "title": "20 - Tillie",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_20_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_20_delamare.txt",
+      "size_kb": 465
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_21_delamare",
+      "title": "21 - The Huntsmen",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_21_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_21_delamare.txt",
+      "size_kb": 338
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_16_delamare",
+      "title": "16 - Cake and Sack",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_16_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_16_delamare.txt",
+      "size_kb": 496
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_17_delamare",
+      "title": "17 - The Barber's",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_17_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_17_delamare.txt",
+      "size_kb": 489
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_18_delamare",
+      "title": "18 - The Ship of Rio",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_18_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_18_delamare.txt",
+      "size_kb": 702
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_22_delamare",
+      "title": "22 - Tired Tim",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_22_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_22_delamare.txt",
+      "size_kb": 411
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_14_delamare",
+      "title": "14 - The Little Bird",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_14_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_14_delamare.txt",
+      "size_kb": 429
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_25_delamare",
+      "title": "25 - Then",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_25_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_25_delamare.txt",
+      "size_kb": 463
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_26_delamare",
+      "title": "26 - The Quartette",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_26_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_26_delamare.txt",
+      "size_kb": 554
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_27_delamare",
+      "title": "27 - Poor Henry",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_27_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_27_delamare.txt",
+      "size_kb": 410
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_28_delamare",
+      "title": "28 - The Lost Shoe",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_28_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_28_delamare.txt",
+      "size_kb": 826
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_33_delamare",
+      "title": "33 - The Bookworm",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_33_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_33_delamare.txt",
+      "size_kb": 562
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_30_delamare",
+      "title": "30 - The Truants",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_30_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_30_delamare.txt",
+      "size_kb": 731
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_31_delamare",
+      "title": "31 - The Window",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_31_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_31_delamare.txt",
+      "size_kb": 333
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_29_delamare",
+      "title": "29 - Full Moon",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_29_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_29_delamare.txt",
+      "size_kb": 460
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_34_delamare",
+      "title": "34 - Berries",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_34_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_34_delamare.txt",
+      "size_kb": 1192
+    },
+    {
+      "id": "peacock_pie_bk_2110_librivox_peacockpie_32_delamare",
+      "title": "32 - Mistletoe",
+      "genre": "en_short_poems",
+      "audio": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_32_delamare.mp3",
+      "text": "en_short_poems/peacock_pie_bk_2110_librivox_peacockpie_32_delamare.txt",
+      "size_kb": 535
     }
   ]
 }

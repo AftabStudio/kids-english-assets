@@ -10,6 +10,11 @@
       "id": "en_poems",
       "title": "English Kids Poems",
       "count": 45
+    },
+    {
+      "id": "en_kids_poetry",
+      "title": "Children Poetry Collection",
+      "count": 40
     }
   ],
   "tracks": [
@@ -732,6 +737,326 @@
       "audio": "en_poems/childs_garden_verses_librivox_cgv_1_stevenson.mp3",
       "text": "en_poems/childs_garden_verses_librivox_cgv_1_stevenson.txt",
       "size_kb": 19232
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_onthewaytothesun_hdl",
+      "title": "06 - On The Way To The Sun",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_onthewaytothesun_hdl.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_onthewaytothesun_hdl.txt",
+      "size_kb": 1317
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_talegingerpickles_je",
+      "title": "09 - The Tale of Ginger and Pickles",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_talegingerpickles_je.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_talegingerpickles_je.txt",
+      "size_kb": 3642
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_taleflopsybunnies_je",
+      "title": "08 - The Tale of the Flopsy Bunnies",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_taleflopsybunnies_je.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_taleflopsybunnies_je.txt",
+      "size_kb": 3427
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_howcamelgothishump_lks",
+      "title": "03 - How the Camel Got His Hump",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_howcamelgothishump_lks.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_howcamelgothishump_lks.txt",
+      "size_kb": 2993
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_babayaga_vm",
+      "title": "01 - The Baba Yaga",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_babayaga_vm.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_babayaga_vm.txt",
+      "size_kb": 2994
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_thedogandthewolf_dc",
+      "title": "11 - The Dog and the Wolf",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_thedogandthewolf_dc.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_thedogandthewolf_dc.txt",
+      "size_kb": 1125
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_talesquirrelnutkin_je",
+      "title": "10 - The Tale of Squirrel Nutkin",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_talesquirrelnutkin_je.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_talesquirrelnutkin_je.txt",
+      "size_kb": 3875
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_trytryagain_dl",
+      "title": "14 - Try, Try Again",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_trytryagain_dl.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_trytryagain_dl.txt",
+      "size_kb": 1839
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_maxandmaurice_nl",
+      "title": "05 - Max and Maurice - A Juvenile History in Seven Tricks",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_maxandmaurice_nl.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_maxandmaurice_nl.txt",
+      "size_kb": 7536
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_leifandhisnewland_vm",
+      "title": "04 - Leif and His New Land",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_leifandhisnewland_vm.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_leifandhisnewland_vm.txt",
+      "size_kb": 4969
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_sixgiantsgriffin_cf",
+      "title": "07 - Six Giants and a Griffin",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_sixgiantsgriffin_cf.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_sixgiantsgriffin_cf.txt",
+      "size_kb": 8787
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_01_unknown",
+      "title": "01 - Red Riding-Hood",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_01_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_01_unknown.txt",
+      "size_kb": 4002
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_elephantschild_pw",
+      "title": "02 - The Elephant's Child",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_elephantschild_pw.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_elephantschild_pw.txt",
+      "size_kb": 8868
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_windsfun_an",
+      "title": "15 - The Wind's Fun",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_windsfun_an.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_windsfun_an.txt",
+      "size_kb": 1369
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_treasureinthehouse_sr",
+      "title": "13 - The Treasure in the House",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_treasureinthehouse_sr.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_treasureinthehouse_sr.txt",
+      "size_kb": 2507
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_02_unknown",
+      "title": "02 - Puss-in-Boots",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_02_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_02_unknown.txt",
+      "size_kb": 3374
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_04_unknown",
+      "title": "04 - Cock Robin's Death",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_04_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_04_unknown.txt",
+      "size_kb": 904
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_05_unknown",
+      "title": "05 - Jack and Bean-Stalk",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_05_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_05_unknown.txt",
+      "size_kb": 5061
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_06_unknown",
+      "title": "06 - Tom Thumb",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_06_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_06_unknown.txt",
+      "size_kb": 3667
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_07_unknown",
+      "title": "07 - Cinderella",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_07_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_07_unknown.txt",
+      "size_kb": 3974
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_09_unknown",
+      "title": "09 - Punch and Judy.",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_09_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_09_unknown.txt",
+      "size_kb": 1975
+    },
+    {
+      "id": "childrensshortworks047_2112_librivox_csw047_theoldoaktree_cb",
+      "title": "12 - The Old Oak Tree",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_theoldoaktree_cb.mp3",
+      "text": "en_kids_poetry/childrensshortworks047_2112_librivox_csw047_theoldoaktree_cb.txt",
+      "size_kb": 3763
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_10_unknown",
+      "title": "10 - The Pets",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_10_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_10_unknown.txt",
+      "size_kb": 3383
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_08_unknown",
+      "title": "08 - The Three Bears",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_08_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_08_unknown.txt",
+      "size_kb": 3463
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_11_unknown",
+      "title": "11 - Nursery Songs",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_11_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_11_unknown.txt",
+      "size_kb": 2040
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_12_unknown",
+      "title": "12 - Nursery Rhymes",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_12_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_12_unknown.txt",
+      "size_kb": 9450
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_02_anonymous",
+      "title": "02 - Section 02",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_02_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_02_anonymous.txt",
+      "size_kb": 9311
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_01_anonymous",
+      "title": "01 - Section 01",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_01_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_01_anonymous.txt",
+      "size_kb": 10332
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_03_anonymous",
+      "title": "03 - Section 03",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_03_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_03_anonymous.txt",
+      "size_kb": 7922
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_05_anonymous",
+      "title": "05 - Section 05",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_05_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_05_anonymous.txt",
+      "size_kb": 9264
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_04_anonymous",
+      "title": "04 - Section 04",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_04_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_04_anonymous.txt",
+      "size_kb": 10040
+    },
+    {
+      "id": "real_mother_goose_ah_librivox_mothergoose_06_anonymous",
+      "title": "06 - Section 06",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_06_anonymous.mp3",
+      "text": "en_kids_poetry/real_mother_goose_ah_librivox_mothergoose_06_anonymous.txt",
+      "size_kb": 7795
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_baseballabcs_kml",
+      "title": "04 - Baseball ABC",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_baseballabcs_kml.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_baseballabcs_kml.txt",
+      "size_kb": 1459
+    },
+    {
+      "id": "thenationalnurserybook_1507_librivox_thenationalnurserybook_03_unknown",
+      "title": "03 - Mother Hubbard",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_03_unknown.mp3",
+      "text": "en_kids_poetry/thenationalnurserybook_1507_librivox_thenationalnurserybook_03_unknown.txt",
+      "size_kb": 1174
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_enchanted_cb",
+      "title": "01 - The Enchanted Types",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_enchanted_cb.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_enchanted_cb.txt",
+      "size_kb": 5436
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_talefiercebadrabbit_je",
+      "title": "07 - The Tale of a Fierce Bad Rabbit",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_talefiercebadrabbit_je.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_talefiercebadrabbit_je.txt",
+      "size_kb": 533
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_taleoftomkitten_rj",
+      "title": "09 - The Tale of Tom Kitten",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_taleoftomkitten_rj.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_taleoftomkitten_rj.txt",
+      "size_kb": 2243
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_howrhinocerosgothisskin_lv",
+      "title": "05 - How the Rhinoceros Got His Skin",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_howrhinocerosgothisskin_lv.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_howrhinocerosgothisskin_lv.txt",
+      "size_kb": 2906
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_taleofpeterrabbit_rj",
+      "title": "08 - The Tale of Peter Rabbit",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_taleofpeterrabbit_rj.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_taleofpeterrabbit_rj.txt",
+      "size_kb": 3209
+    },
+    {
+      "id": "childrensshortworks048_2202_librivox_csw048_nightingaleandtherose_sk",
+      "title": "06 - The Nightingale and the Rose",
+      "genre": "en_kids_poetry",
+      "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_nightingaleandtherose_sk.mp3",
+      "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_nightingaleandtherose_sk.txt",
+      "size_kb": 8201
     }
   ]
 }

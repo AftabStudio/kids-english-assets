@@ -35,6 +35,11 @@
       "id": "en_lullabies_songs",
       "title": "Kids Songs & Lullabies",
       "count": 60
+    },
+    {
+      "id": "en_adventures",
+      "title": "Classic Kids Adventures",
+      "count": 65
     }
   ],
   "tracks": [
@@ -3077,6 +3082,526 @@
       "audio": "en_lullabies_songs/014301_201710_01_30_01.mp3",
       "text": "en_lullabies_songs/014301_201710_01_30_01.txt",
       "size_kb": 1156
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_00_",
+      "title": "00 - Introduction",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_00_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_00_.txt",
+      "size_kb": 862
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_09_",
+      "title": "09 - Chapter IX. The Queen of the Field Mice",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_09_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_09_.txt",
+      "size_kb": 4067
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_07_",
+      "title": "07 - Chapter VII. The Journey to the Great Oz",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_07_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_07_.txt",
+      "size_kb": 4967
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_08_",
+      "title": "08 - Chapter VIII. The Deadly Poppy Field",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_08_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_08_.txt",
+      "size_kb": 5353
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_02_",
+      "title": "02 - Chapter II. The Council with the Munchkins",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_02_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_02_.txt",
+      "size_kb": 5798
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_05_",
+      "title": "05 - Chapter V. The Rescue of the Tin Woodman",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_05_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_05_.txt",
+      "size_kb": 5790
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_04_",
+      "title": "04 - Chapter IV. The Road Through the Forest",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_04_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_04_.txt",
+      "size_kb": 4037
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_03_",
+      "title": "03 - Chapter III. How Dorothy Saved the Scarecrow",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_03_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_03_.txt",
+      "size_kb": 5485
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_06_",
+      "title": "06 - Chapter VI. The Cowardly Lion",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_06_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_06_.txt",
+      "size_kb": 4380
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_10_",
+      "title": "10 - Chapter X. The Guardian of the Gates",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_10_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_10_.txt",
+      "size_kb": 5679
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_01_",
+      "title": "01 - Chapter I. The Cyclone",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_01_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_01_.txt",
+      "size_kb": 3365
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_16_",
+      "title": "16 - Chapter XVI. The Magic Art of the Great Humbug",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_16_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_16_.txt",
+      "size_kb": 2921
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_12_",
+      "title": "12 - Chapter XII. The Search for the Wicked Witch",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_12_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_12_.txt",
+      "size_kb": 10626
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_14_",
+      "title": "14 - Chapter XIV. The Winged Monkeys",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_14_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_14_.txt",
+      "size_kb": 5505
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_17_",
+      "title": "17 - Chapter XVII. How the Balloon was Launched",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_17_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_17_.txt",
+      "size_kb": 3320
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_13_",
+      "title": "13 - Chapter XIII. How the Four Were Reunited",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_13_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_13_.txt",
+      "size_kb": 3559
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_15_",
+      "title": "15 - Chapter XV. The Discovery of Oz the Terrible",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_15_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_15_.txt",
+      "size_kb": 7920
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_18_",
+      "title": "18 - Chapter XVIII. Away to the South",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_18_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_18_.txt",
+      "size_kb": 3523
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_24_",
+      "title": "24 - Chapter XXIV. Home Again",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_24_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_24_.txt",
+      "size_kb": 448
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_19_",
+      "title": "19 - Chapter XIX. Attacked by the Fighting Trees",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_19_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_19_.txt",
+      "size_kb": 2982
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_01_barrie",
+      "title": "01 - Chapter 1 Peter Breaks Through",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_01_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_01_barrie.txt",
+      "size_kb": 8947
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_21_",
+      "title": "21 - Chapter XXI. The Lion Becomes the King of Beasts",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_21_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_21_.txt",
+      "size_kb": 2774
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_23_",
+      "title": "23 - Chapter XXIII. The Good Witch Grants Dorothy’s Wish",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_23_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_23_.txt",
+      "size_kb": 3781
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_07_barrie",
+      "title": "07 - Chapter 7 The Home Under The Ground",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_07_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_07_barrie.txt",
+      "size_kb": 7495
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_04_barrie",
+      "title": "04 - Chapter 4 The Flight",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_04_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_04_barrie.txt",
+      "size_kb": 8759
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_22_",
+      "title": "22 - Chapter XXII. The Country of the Quadlings",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_22_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_22_.txt",
+      "size_kb": 2829
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_20_",
+      "title": "20 - Chapter XX. The Dainty China Country",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_20_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_20_.txt",
+      "size_kb": 4561
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_02_barrie",
+      "title": "02 - Chapter 2 The Shadow",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_02_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_02_barrie.txt",
+      "size_kb": 8745
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_09_barrie",
+      "title": "09 - Chapter 9 The Never Bird",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_09_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_09_barrie.txt",
+      "size_kb": 3434
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_06_barrie",
+      "title": "06 - Chapter 6 The Little House",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_06_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_06_barrie.txt",
+      "size_kb": 8818
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_12_barrie",
+      "title": "12 - Chapter 12 The Children Are Carried Off",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_12_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_12_barrie.txt",
+      "size_kb": 5584
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_10_barrie",
+      "title": "10 - Chapter 10 The Happy Home",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_10_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_10_barrie.txt",
+      "size_kb": 6646
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_13_barrie",
+      "title": "13 - Chapter 13 Do You Believe In Faires?",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_13_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_13_barrie.txt",
+      "size_kb": 9395
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_11_barrie",
+      "title": "11 - Chapter 11 Wendy's Story",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_11_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_11_barrie.txt",
+      "size_kb": 7924
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_14_barrie",
+      "title": "14 - Chapter 14 The Pirate Ship",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_14_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_14_barrie.txt",
+      "size_kb": 7586
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_15_barrie",
+      "title": "15 - Chapter 15 \"Hook Or Me This Time\"",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_15_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_15_barrie.txt",
+      "size_kb": 10089
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_01_garis",
+      "title": "01 - Lulu Wibblewobble Stuck in the Mud",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_01_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_01_garis.txt",
+      "size_kb": 3358
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_02_garis",
+      "title": "02 - Jimmy Wibblewobble in an Auto",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_02_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_02_garis.txt",
+      "size_kb": 3026
+    },
+    {
+      "id": "peterpan_1706_librivox_peterpan_16_barrie",
+      "title": "16 - Chapter 16 The Return Home",
+      "genre": "en_adventures",
+      "audio": "en_adventures/peterpan_1706_librivox_peterpan_16_barrie.mp3",
+      "text": "en_adventures/peterpan_1706_librivox_peterpan_16_barrie.txt",
+      "size_kb": 9321
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_05_garis",
+      "title": "05 - A Visit to Billie Bushytail",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_05_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_05_garis.txt",
+      "size_kb": 3378
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_04_garis",
+      "title": "04 - Jimmie and the Waterfall",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_04_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_04_garis.txt",
+      "size_kb": 3582
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_03_garis",
+      "title": "03 - Alice Wibblewobble's New Bonnet",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_03_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_03_garis.txt",
+      "size_kb": 3150
+    },
+    {
+      "id": "wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_11_",
+      "title": "11 - Chapter XI. The Wonderful Emerald City of Oz",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_11_.mp3",
+      "text": "en_adventures/wonderful_wizard_of_oz_version_9_2308_librivox_wonderfulwizardofoz_11_.txt",
+      "size_kb": 10711
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_06_garis",
+      "title": "06 - Jimmie as a Flying Machine",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_06_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_06_garis.txt",
+      "size_kb": 3214
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_08_garis",
+      "title": "08 - Who the Fairy Prince Was",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_08_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_08_garis.txt",
+      "size_kb": 4452
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_09_garis",
+      "title": "09 - Grandfather Goosey-Gander in Trouble",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_09_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_09_garis.txt",
+      "size_kb": 3358
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_07_garis",
+      "title": "07 - Lulu and the Gold Fish",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_07_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_07_garis.txt",
+      "size_kb": 3451
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_10_garis",
+      "title": "10 - The Rooster Tries to Swim",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_10_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_10_garis.txt",
+      "size_kb": 3611
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_12_garis",
+      "title": "12 - A Visit to Grandpa Wibblewobble",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_12_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_12_garis.txt",
+      "size_kb": 3326
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_16_garis",
+      "title": "16 - The Wibblewobble Home on Fire",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_16_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_16_garis.txt",
+      "size_kb": 2993
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_11_garis",
+      "title": "11 - Alice Wibblewobble's Enchanted Castle",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_11_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_11_garis.txt",
+      "size_kb": 3269
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_14_garis",
+      "title": "14 - Lulu and the Pussy Willows",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_14_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_14_garis.txt",
+      "size_kb": 2901
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_13_garis",
+      "title": "13 - A Visit from Aunt Lettie",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_13_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_13_garis.txt",
+      "size_kb": 3082
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_17_garis",
+      "title": "17 - How the Fairy Prince was Caught",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_17_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_17_garis.txt",
+      "size_kb": 2912
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_15_garis",
+      "title": "15 - Playing a Ball Game",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_15_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_15_garis.txt",
+      "size_kb": 3212
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_19_garis",
+      "title": "19 - The Rats Who Took the Eggs",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_19_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_19_garis.txt",
+      "size_kb": 2859
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_18_garis",
+      "title": "18 - The Fairy Prince Does a Magic Trick",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_18_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_18_garis.txt",
+      "size_kb": 3010
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_20_garis",
+      "title": "20 - How Jimmie Stood On His Head",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_20_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_20_garis.txt",
+      "size_kb": 2874
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_21_garis",
+      "title": "21 - Lulu and Aunt Lettie",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_21_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_21_garis.txt",
+      "size_kb": 2819
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_22_garis",
+      "title": "22 - How Alice Cut her Foot",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_22_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_22_garis.txt",
+      "size_kb": 2997
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_24_garis",
+      "title": "24 - The Wibblewobble's Party",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_24_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_24_garis.txt",
+      "size_kb": 3532
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_27_garis",
+      "title": "27 - Alice and the Puppy Dogs",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_27_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_27_garis.txt",
+      "size_kb": 2963
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_23_garis",
+      "title": "23 - Jimmie in a Tall Tree",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_23_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_23_garis.txt",
+      "size_kb": 2933
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_25_garis",
+      "title": "25 - Lulu and the Golden Fairy",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_25_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_25_garis.txt",
+      "size_kb": 3215
+    },
+    {
+      "id": "wibblewobble_1312_librivox_wibblewobble_26_garis",
+      "title": "26 - Jimmie and the Black Cow",
+      "genre": "en_adventures",
+      "audio": "en_adventures/wibblewobble_1312_librivox_wibblewobble_26_garis.mp3",
+      "text": "en_adventures/wibblewobble_1312_librivox_wibblewobble_26_garis.txt",
+      "size_kb": 3280
     }
   ]
 }

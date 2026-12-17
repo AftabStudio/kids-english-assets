@@ -2,10 +2,371 @@
   "version": 1,
   "genres": [
     {
-      "id": "en_poems",
-      "title": "English Kids Poems",
-      "count": 0
+      "id": "en_nursery_rhymes",
+      "title": "English Nursery Rhymes",
+      "count": 45
     }
   ],
-  "tracks": []
+  "tracks": [
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_02_cory",
+      "title": "02 - What the Rooster Said",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_02_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_02_cory.txt",
+      "size_kb": 1441
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_01_cory",
+      "title": "01 - Young Mother Goose",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_01_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_01_cory.txt",
+      "size_kb": 1706
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_06_perrault",
+      "title": "06 - Blue Beard",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_06_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_06_perrault.txt",
+      "size_kb": 6148
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_08_perrault",
+      "title": "08 - Little Red Riding-hood",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_08_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_08_perrault.txt",
+      "size_kb": 2434
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_03_perrault",
+      "title": "03 - Little Thumb",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_03_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_03_perrault.txt",
+      "size_kb": 10812
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_04_perrault",
+      "title": "04 - The Master Cat, or Puss in Boots",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_04_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_04_perrault.txt",
+      "size_kb": 5479
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_01_perrault",
+      "title": "01 - Cinderella, or the Little Glass Slipper",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_01_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_01_perrault.txt",
+      "size_kb": 7978
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_05_perrault",
+      "title": "05 - Riquet of the Tuft",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_05_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_05_perrault.txt",
+      "size_kb": 8149
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_02_perrault",
+      "title": "02 - The Sleeping Beauty in the Wood",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_02_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_02_perrault.txt",
+      "size_kb": 11310
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_04_cory",
+      "title": "04 - Pinky-toe Song",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_04_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_04_cory.txt",
+      "size_kb": 1763
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_05_cory",
+      "title": "05 - Young Mother Hubbard",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_05_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_05_cory.txt",
+      "size_kb": 1415
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_03_cory",
+      "title": "03 - The Hat House",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_03_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_03_cory.txt",
+      "size_kb": 1988
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_06_cory",
+      "title": "06 - Puss Goes Sailing in an Air-ship",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_06_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_06_cory.txt",
+      "size_kb": 1384
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_07_cory",
+      "title": "07 - The Silvery Voice in the Sky",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_07_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_07_cory.txt",
+      "size_kb": 2049
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_08_cory",
+      "title": "08 - A Day in Port",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_08_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_08_cory.txt",
+      "size_kb": 1640
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_09_cory",
+      "title": "09 - The Pretty Dressmaker",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_09_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_09_cory.txt",
+      "size_kb": 1425
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_11_cory",
+      "title": "11 - The Little Blue Chauffeur",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_11_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_11_cory.txt",
+      "size_kb": 1658
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_10_cory",
+      "title": "10 - Candy Town Ferry",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_10_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_10_cory.txt",
+      "size_kb": 1657
+    },
+    {
+      "id": "talesofmothergoose_1711_librivox_talesofmothergoose_07_perrault",
+      "title": "07 - The Fairy",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_07_perrault.mp3",
+      "text": "en_nursery_rhymes/talesofmothergoose_1711_librivox_talesofmothergoose_07_perrault.txt",
+      "size_kb": 2966
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_12_cory",
+      "title": "12 - The Little Dapple Motor-car",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_12_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_12_cory.txt",
+      "size_kb": 1510
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_14_cory",
+      "title": "14 - Jack and Jill",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_14_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_14_cory.txt",
+      "size_kb": 1606
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_15_cory",
+      "title": "15 - New Man in the Moon",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_15_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_15_cory.txt",
+      "size_kb": 1322
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_13_cory",
+      "title": "13 - Waking the Princess",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_13_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_13_cory.txt",
+      "size_kb": 1632
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_19_cory",
+      "title": "19 - Dapple Gray Was Balky",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_19_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_19_cory.txt",
+      "size_kb": 1658
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_17_cory",
+      "title": "17 - Queerville",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_17_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_17_cory.txt",
+      "size_kb": 1486
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_16_cory",
+      "title": "16 - The Trolley-car",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_16_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_16_cory.txt",
+      "size_kb": 2478
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_18_cory",
+      "title": "18 - Shooting-stars",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_18_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_18_cory.txt",
+      "size_kb": 1695
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_21_cory",
+      "title": "21 - Yankee Doodle Up in the Air",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_21_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_21_cory.txt",
+      "size_kb": 1347
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_20_cory",
+      "title": "20 - Hot Catnip Tea",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_20_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_20_cory.txt",
+      "size_kb": 1686
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_22_cory",
+      "title": "22 - Mary Had a Little Pom",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_22_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_22_cory.txt",
+      "size_kb": 2048
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_24_cory",
+      "title": "24 - Poor Moon!",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_24_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_24_cory.txt",
+      "size_kb": 1598
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_23_cory",
+      "title": "23 - Lots of Things Happen",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_23_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_23_cory.txt",
+      "size_kb": 1579
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_25_cory",
+      "title": "25 - Back to the Sawdust Ring",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_25_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_25_cory.txt",
+      "size_kb": 1503
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_28_cory",
+      "title": "28 - Home to the Old Farm",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_28_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_28_cory.txt",
+      "size_kb": 1554
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_26_cory",
+      "title": "26 - Don’t Tell a Lie",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_26_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_26_cory.txt",
+      "size_kb": 1344
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_27_cory",
+      "title": "27 - The Silver-fish",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_27_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_27_cory.txt",
+      "size_kb": 1787
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_29_cory",
+      "title": "29 - Puss Has a Narrow Escape",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_29_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_29_cory.txt",
+      "size_kb": 1655
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_30_cory",
+      "title": "30 - King Coal and King Cinder",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_30_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_30_cory.txt",
+      "size_kb": 1478
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_31_cory",
+      "title": "31 - The Tale of Sir Launcelot",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_31_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_31_cory.txt",
+      "size_kb": 1674
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_33_cory",
+      "title": "33 - More about Rock-a-by Baby",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_33_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_33_cory.txt",
+      "size_kb": 1664
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_32_cory",
+      "title": "32 - The Foolish Miller",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_32_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_32_cory.txt",
+      "size_kb": 1541
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_34_cory",
+      "title": "34 - The Fly-man",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_34_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_34_cory.txt",
+      "size_kb": 1413
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_35_cory",
+      "title": "35 - The Mouse-chase",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_35_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_35_cory.txt",
+      "size_kb": 1272
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_37_cory",
+      "title": "37 - A Cheerful Disposition",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_37_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_37_cory.txt",
+      "size_kb": 1799
+    },
+    {
+      "id": "pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_36_cory",
+      "title": "36 - The Little Gold Ring",
+      "genre": "en_nursery_rhymes",
+      "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_36_cory.mp3",
+      "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_36_cory.txt",
+      "size_kb": 1528
+    }
+  ]
 }

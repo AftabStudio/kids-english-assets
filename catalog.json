@@ -15,6 +15,11 @@
       "id": "en_kids_poetry",
       "title": "Children Poetry Collection",
       "count": 40
+    },
+    {
+      "id": "en_fables",
+      "title": "Aesop Fables",
+      "count": 40
     }
   ],
   "tracks": [
@@ -1057,6 +1062,326 @@
       "audio": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_nightingaleandtherose_sk.mp3",
       "text": "en_kids_poetry/childrensshortworks048_2202_librivox_csw048_nightingaleandtherose_sk.txt",
       "size_kb": 8201
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_04_aesop",
+      "title": "04 - Fables 13-16: The Bundle of Sticks; The Wolf and the Crane; The Ass and His Driver; The Oxen and the Wheels",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_04_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_04_aesop.txt",
+      "size_kb": 2227
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_01_aesop",
+      "title": "01 - Fables 1-4: The Wolf and the Kid; The Tortoise and the Ducks; The Young Crab and His Mother; The Frogs and the Ox",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_01_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_01_aesop.txt",
+      "size_kb": 3003
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_06_aesop",
+      "title": "06 - Fables 21-24: The Farmer and the Stork; The Sheep and the Pig; The Travelers and the Purse; The Lion and the Ass",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_06_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_06_aesop.txt",
+      "size_kb": 1941
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_03_aesop",
+      "title": "03 - Fables 9-12: Hercules and the Wagoner; The Kid and the Wolf; The Town Mouse and the Country Mouse; The Fox and the Grapes",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_03_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_03_aesop.txt",
+      "size_kb": 2599
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_10_aesop",
+      "title": "10 - Fables 37-40: The Lion and the Gnat; The Leap at Rhodes; The Cock and the Jewel; The Monkey and the Camel",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_10_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_10_aesop.txt",
+      "size_kb": 1888
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_08_aesop",
+      "title": "08 - Fables 29-32: The Rat and the Elephant; The Boys and the Frogs; The Crow and the Pitcher; The Ants and the Grasshopper",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_08_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_08_aesop.txt",
+      "size_kb": 2034
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_02_aesop",
+      "title": "02 - Fables 5-8: The Dog, the Cock, and the Fox; Belling the Cat; The Eagle and the Jackdaw; The Boy and the Filberts",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_02_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_02_aesop.txt",
+      "size_kb": 2878
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_07_aesop",
+      "title": "07 - Fables 25-28: The Frogs Who Wished for a King; The Owl and the Grasshopper; The Wolf and His Shadow; The Oak and the Reeds",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_07_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_07_aesop.txt",
+      "size_kb": 2964
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_05_aesop",
+      "title": "05 - Fables 17-20: The Lion and the Mouse; The Shepherd Boy and the Wolf; The Gnat and the Bull; The Plane Tree",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_05_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_05_aesop.txt",
+      "size_kb": 3054
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_09_aesop",
+      "title": "09 - Fables 33-36: The Ass Carrying the Image; A Raven and a Swan; The Two Goats; The Ass and the Load of Salt",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_09_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_09_aesop.txt",
+      "size_kb": 2212
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_11_aesop",
+      "title": "11 - Fables 41-44: The Wild Boar and the Fox; The Ass, the Fox, and the Lion; The Birds, the Beasts, and the Bat; The Lion, the Bear, and the Fox",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_11_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_11_aesop.txt",
+      "size_kb": 2284
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_13_aesop",
+      "title": "13 - Fables 49-52: The Travelers and the Sea; The Wolf and the Lion; The Stag and His Reflection; The Peacock",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_13_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_13_aesop.txt",
+      "size_kb": 1772
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_18_aesop",
+      "title": "18 - Fables 69-72: The Dog in the Manger; The Wolf and the Goat; The Ass and the Grasshoppers; The Mule",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_18_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_18_aesop.txt",
+      "size_kb": 2522
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_14_aesop",
+      "title": "14 - Fables 53-56: The Mice and the Weasels; The Wolf and the Lean Dog; The Fox and the Lion; The Lion and the Ass",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_14_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_14_aesop.txt",
+      "size_kb": 2264
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_12_aesop",
+      "title": "12 - Fables 45-48: The Wolf and the Lamb; The Wolf and the Sheep; The Hares and the Frogs; The Fox and the Stork",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_12_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_12_aesop.txt",
+      "size_kb": 2422
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_17_aesop",
+      "title": "17 - Fables 65-68: The Bear and the Bees; The Fox and the Leopard: The Heron; The Cock and the Fox",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_17_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_17_aesop.txt",
+      "size_kb": 2390
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_16_aesop",
+      "title": "16 - Fables 61-64: The Monkey and the Cat; The Dogs and the Fox; The Dogs and the Hides; The Rabbit, the Weasel, and the Cat",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_16_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_16_aesop.txt",
+      "size_kb": 1832
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_15_aesop",
+      "title": "15 - Fables 57-60: The Dog and His Master's Dinner; The Vain Jackdaw and his Borrowed Feathers; The Monkey and the Dolphin; The Wolf and the Ass",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_15_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_15_aesop.txt",
+      "size_kb": 2425
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_19_aesop",
+      "title": "19 - Fables 73-76: The Fox and the Goat; The Cat the Cock, and the Young Mouse; The Wolf and the Shepherd; The Peacock and the Crane",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_19_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_19_aesop.txt",
+      "size_kb": 3470
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_20_aesop",
+      "title": "20 - Fables 77-80: The Farmer and the Cranes; The Farmer and His Sons; The Two Pots; The Goose and the Golden Egg",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_20_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_20_aesop.txt",
+      "size_kb": 3331
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_21_aesop",
+      "title": "21 - Fables 81-84: The Fighting Bulls and the Frog; The Mouse and the Weasel; The Farmer and the Snake; The Goatherd and the Wild Goats",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_21_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_21_aesop.txt",
+      "size_kb": 2192
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_22_aesop",
+      "title": "22 - Fables 85-88: The Spendthrift and the Swallow; The Cat and the Birds; The Dog and the Oyster; The Astrologer",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_22_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_22_aesop.txt",
+      "size_kb": 2176
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_23_aesop",
+      "title": "23 - Fables 89-92: Three Bullocks and a Lion; Mercury and the Woodman; The Frog and the Mouse; The Fox and the Crab",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_23_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_23_aesop.txt",
+      "size_kb": 3529
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_25_aesop",
+      "title": "25 - Fables 97-100: The Old Lion and the Fox; The Man and the Lion; The Ass and the Lap Dog; The Milkmaid and Her Pail",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_25_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_25_aesop.txt",
+      "size_kb": 2568
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_24_aesop",
+      "title": "24 - Fables 93-96: The Serpent and the Eagle; The Wolf in Sheep's Clothing; The Bull and the Goat; The Eagle and the Beetle",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_24_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_24_aesop.txt",
+      "size_kb": 2968
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_27_aesop",
+      "title": "27 - Fables 105-108: The Fox and the Hedgehog; The Bat and the Weasels; The Quack Toad; The Fox Without a Tail",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_27_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_27_aesop.txt",
+      "size_kb": 2616
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_28_aesop",
+      "title": "28 - Fables 109-112: The Mischievous Dog; The Rose and the Butterfly; The Cat and the Fox; The Boy and the Nettles",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_28_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_28_aesop.txt",
+      "size_kb": 2169
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_29_aesop",
+      "title": "29 - Fables 113-116: The Old Lion; The Fox and the Pheasants; Two Travelers and a Bear; The Porcupine and the Snakes",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_29_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_29_aesop.txt",
+      "size_kb": 2497
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_30_aesop",
+      "title": "30 - Fables 117-120: The Fox and the Monkey; The Mother and the Wolf; The Flies and the Honey; The Eagle and the Kite",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_30_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_30_aesop.txt",
+      "size_kb": 2039
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_31_aesop",
+      "title": "Fables 121-124: The Stag, the Sheep, and the Wolf; The Animals and the Plague; The Shepherd and the Lion; The Dog and His Reflection",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_31_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_31_aesop.txt",
+      "size_kb": 2724
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_33_aesop",
+      "title": "33 - Fables 129-132: The Fox and the Crow; The Ass and His Shadow; The Miller, His Son, and the Ass; The Ant and the Dove",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_33_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_33_aesop.txt",
+      "size_kb": 3036
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_32_aesop",
+      "title": "32 - Fables 125-128: The Hare and the Tortoise; The Bees and Wasps, and the Hornet; The Lark and Her Young Ones; The Cat and the Old Rat",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_32_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_32_aesop.txt",
+      "size_kb": 3382
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_34_aesop",
+      "title": "34 - Fables 133-136: The Man and the Satyr; The Wolf, the Kid, and the Goat; The Swallow and the Crow; Jupiter and the Monkey",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_34_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_34_aesop.txt",
+      "size_kb": 1783
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_37_aesop",
+      "title": "37 - Fables 145-146: The Fisherman and the Little Fish; The Fighting Cocks and the Eagle",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_37_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_37_aesop.txt",
+      "size_kb": 990
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_35_aesop",
+      "title": "35 - Fables 137-140: The Lion, the Ass, and the Fox; The Lion's Share; The Mole and his Mother; The North Wind and the Sun",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_35_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_35_aesop.txt",
+      "size_kb": 2278
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_36_aesop",
+      "title": "36 - Fables 141-144: The Hare and His Ears; The Wolves and the Sheep; The Fox and the Cock; The Ass in the Lion's Skin",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_36_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_36_aesop.txt",
+      "size_kb": 3498
+    },
+    {
+      "id": "aesopinrhyme_1704_librivox_aesopinrhyme_01_taylor",
+      "title": "01 - The Oak and the Reed",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_01_taylor.mp3",
+      "text": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_01_taylor.txt",
+      "size_kb": 1205
+    },
+    {
+      "id": "aesopinrhyme_1704_librivox_aesopinrhyme_02_taylor",
+      "title": "02 - The Fox and the Lion",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_02_taylor.mp3",
+      "text": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_02_taylor.txt",
+      "size_kb": 611
+    },
+    {
+      "id": "aesopinrhyme_1704_librivox_aesopinrhyme_03_taylor",
+      "title": "03 - The Frogs",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_03_taylor.mp3",
+      "text": "en_fables/aesopinrhyme_1704_librivox_aesopinrhyme_03_taylor.txt",
+      "size_kb": 1580
+    },
+    {
+      "id": "aesopforchildren_1308_librivox_theaesopforchildren_26_aesop",
+      "title": "26 - Fables 101-104: The Wolf and the Shepherd; The Goatherd and the Goat; The Miser; The Wolf and the House Dog",
+      "genre": "en_fables",
+      "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_26_aesop.mp3",
+      "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_26_aesop.txt",
+      "size_kb": 2464
     }
   ]
 }

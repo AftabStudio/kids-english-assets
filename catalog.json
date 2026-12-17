@@ -20,6 +20,11 @@
       "id": "en_fables",
       "title": "Aesop Fables",
       "count": 40
+    },
+    {
+      "id": "en_fairy_tales",
+      "title": "Classic Fairy Tales",
+      "count": 75
     }
   ],
   "tracks": [
@@ -1382,6 +1387,606 @@
       "audio": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_26_aesop.mp3",
       "text": "en_fables/aesopforchildren_1308_librivox_theaesopforchildren_26_aesop.txt",
       "size_kb": 2464
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_03_jacobs",
+      "title": "03 - The Field of Boliauns",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_03_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_03_jacobs.txt",
+      "size_kb": 2555
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_04_jacobs",
+      "title": "04 - The Horned Women",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_04_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_04_jacobs.txt",
+      "size_kb": 2364
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_07_jacobs",
+      "title": "07 - The Shepherd of Myddvai",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_07_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_07_jacobs.txt",
+      "size_kb": 1946
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_01_jacobs",
+      "title": "01 - Connla and the Fairy Maiden",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_01_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_01_jacobs.txt",
+      "size_kb": 2353
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_10_jacobs",
+      "title": "10 - Munachar and Manachar",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_10_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_10_jacobs.txt",
+      "size_kb": 2936
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_08_jacobs",
+      "title": "08 - The Sprightly Tailor",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_08_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_08_jacobs.txt",
+      "size_kb": 2478
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_12_jacobs",
+      "title": "12 - King O'Toole and His Goose",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_12_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_12_jacobs.txt",
+      "size_kb": 3331
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_00_jacobs",
+      "title": "00 - Preface",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_00_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_00_jacobs.txt",
+      "size_kb": 3940
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_11_jacobs",
+      "title": "11 - Gold-Tree and Silver-Tree",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_11_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_11_jacobs.txt",
+      "size_kb": 2812
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_14_jacobs",
+      "title": "14 - Jack and his Comrades",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_14_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_14_jacobs.txt",
+      "size_kb": 7254
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_15_jacobs",
+      "title": "15 - The Shee an Gannon and the Gruagach Gaire",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_15_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_15_jacobs.txt",
+      "size_kb": 7542
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_06_jacobs",
+      "title": "06 - Hudden and Dudden and Donald O'Neary",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_06_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_06_jacobs.txt",
+      "size_kb": 5383
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_20_jacobs",
+      "title": "20 - Jack and His Master",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_20_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_20_jacobs.txt",
+      "size_kb": 7708
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_25_jacobs",
+      "title": "25 - Brewery of Eggshells",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_25_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_25_jacobs.txt",
+      "size_kb": 1267
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_22_jacobs",
+      "title": "22 - The Tale of Ivan",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_22_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_22_jacobs.txt",
+      "size_kb": 2955
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_21_jacobs",
+      "title": "21 - Beth Gellert",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_21_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_21_jacobs.txt",
+      "size_kb": 1408
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_18_jacobs",
+      "title": "18 - A Legend of Knockmany",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_18_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_18_jacobs.txt",
+      "size_kb": 8465
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_23_jacobs",
+      "title": "23 - Andrew Coffey",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_23_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_23_jacobs.txt",
+      "size_kb": 3324
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_17_jacobs",
+      "title": "17 - The Sea-Maiden",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_17_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_17_jacobs.txt",
+      "size_kb": 9884
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_26_jacobs",
+      "title": "26 - The Lad with the Goat Skin",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_26_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_26_jacobs.txt",
+      "size_kb": 8619
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_19_jacobs",
+      "title": "19 - Fair, Brown, and Trembling",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_19_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_19_jacobs.txt",
+      "size_kb": 10977
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_01_wentworth",
+      "title": "01 - The Little Lace-Maker",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_01_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_01_wentworth.txt",
+      "size_kb": 6789
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_04_wentworth",
+      "title": "04 - The Dancing Sunbeam",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_04_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_04_wentworth.txt",
+      "size_kb": 4436
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_05_wentworth",
+      "title": "05 - The Young Gold-Seeker",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_05_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_05_wentworth.txt",
+      "size_kb": 6050
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_09_wentworth",
+      "title": "09 - Snowdrop and Rosebud",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_09_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_09_wentworth.txt",
+      "size_kb": 8998
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_10_wentworth",
+      "title": "10 - Lazarus and Bummer",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_10_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_10_wentworth.txt",
+      "size_kb": 4026
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_00_perr",
+      "title": "00 - Introduction",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_00_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_00_perr.txt",
+      "size_kb": 8540
+    },
+    {
+      "id": "gold_lands_2_1808_librivox_goldlands_06_wentworth",
+      "title": "06 - The Wishing Cap",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_06_wentworth.mp3",
+      "text": "en_fairy_tales/gold_lands_2_1808_librivox_goldlands_06_wentworth.txt",
+      "size_kb": 10387
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_02_perr",
+      "title": "02 - The Fairy",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_02_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_02_perr.txt",
+      "size_kb": 2900
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_05_perr",
+      "title": "05 - The Master Cat or Puss in Boots",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_05_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_05_perr.txt",
+      "size_kb": 5689
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_03_perr",
+      "title": "03 - Blue Beard",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_03_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_03_perr.txt",
+      "size_kb": 5689
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_06_perr",
+      "title": "06 - Cinderilla or The Little Glass Slipper",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_06_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_06_perr.txt",
+      "size_kb": 7446
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_01_perr",
+      "title": "01 - Little Red Riding Hood",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_01_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_01_perr.txt",
+      "size_kb": 2571
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_07_perr",
+      "title": "07 - Riquet with the Tuft",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_07_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_07_perr.txt",
+      "size_kb": 8145
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_09_perr",
+      "title": "09 - The Ridiculous Wishes",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_09_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_09_perr.txt",
+      "size_kb": 2992
+    },
+    {
+      "id": "celtic_fairy_tales_0903_librivox_celticfairytales_16_jacobs",
+      "title": "16 - The Story Teller at Fault",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_16_jacobs.mp3",
+      "text": "en_fairy_tales/celtic_fairy_tales_0903_librivox_celticfairytales_16_jacobs.txt",
+      "size_kb": 9305
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_01_macmillan",
+      "title": "01 - How Glooskap Made the Birds",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_01_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_01_macmillan.txt",
+      "size_kb": 6210
+    },
+    {
+      "id": "fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_08_perr",
+      "title": "08 - Little Thumb",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_08_perr.mp3",
+      "text": "en_fairy_tales/fairy_tales_perrault_1105_librivox_fairytalesofcharlesperrault_08_perr.txt",
+      "size_kb": 11032
+    },
+    {
+      "id": "fairytales_1601_librivox_fairytalesandstories_03_andersen",
+      "title": "03 - The Princess and the Pea",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_03_andersen.mp3",
+      "text": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_03_andersen.txt",
+      "size_kb": 1579
+    },
+    {
+      "id": "fairytales_1601_librivox_fairytalesandstories_01_andersen",
+      "title": "01 - The Snowdrop",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_01_andersen.mp3",
+      "text": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_01_andersen.txt",
+      "size_kb": 4252
+    },
+    {
+      "id": "fairytales_1601_librivox_fairytalesandstories_02_andersen",
+      "title": "02 - Good Luck Can Lie in a Pin",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_02_andersen.mp3",
+      "text": "en_fairy_tales/fairytales_1601_librivox_fairytalesandstories_02_andersen.txt",
+      "size_kb": 3080
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_03_macmillan",
+      "title": "03 - Saint Nicholas and the Children",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_03_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_03_macmillan.txt",
+      "size_kb": 7601
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_02_macmillan",
+      "title": "02 - Rabbit and the Grain Buyers",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_02_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_02_macmillan.txt",
+      "size_kb": 5947
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_04_macmillan",
+      "title": "04 - The Fall of the Spider Man",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_04_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_04_macmillan.txt",
+      "size_kb": 6564
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_05_macmillan",
+      "title": "05 - The Boy who was Called Thick-head",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_05_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_05_macmillan.txt",
+      "size_kb": 5044
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_07_macmillan",
+      "title": "07 - Great Heart and the Three Tests",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_07_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_07_macmillan.txt",
+      "size_kb": 6142
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_11_macmillan",
+      "title": "11 - Ermine and the Hunter",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_11_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_11_macmillan.txt",
+      "size_kb": 4924
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_09_macmillan",
+      "title": "09 - How Raven Brought Fire to the Indians",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_09_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_09_macmillan.txt",
+      "size_kb": 5918
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_10_macmillan",
+      "title": "10 - The Girl who Always Cried",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_10_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_10_macmillan.txt",
+      "size_kb": 4992
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_13_macmillan",
+      "title": "13 - The Boy and the Dragon",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_13_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_13_macmillan.txt",
+      "size_kb": 6242
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_12_macmillan",
+      "title": "12 - How Rabbit Deceived Fox",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_12_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_12_macmillan.txt",
+      "size_kb": 6708
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_15_macmillan",
+      "title": "15 - The Tobacco Fairy from the Blue Hills",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_15_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_15_macmillan.txt",
+      "size_kb": 3726
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_06_macmillan",
+      "title": "06 - Rabbit and the Indian Chief",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_06_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_06_macmillan.txt",
+      "size_kb": 7931
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_14_macmillan",
+      "title": "14 - Owl with the Great Head and Eyes",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_14_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_14_macmillan.txt",
+      "size_kb": 8027
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_16_macmillan",
+      "title": "16 - Rainbow and the Autumn Leaves",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_16_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_16_macmillan.txt",
+      "size_kb": 5423
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_18_macmillan",
+      "title": "18 - The Children with One Eye",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_18_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_18_macmillan.txt",
+      "size_kb": 3769
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_17_macmillan",
+      "title": "17 - Rabbit and the Moon-Man",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_17_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_17_macmillan.txt",
+      "size_kb": 3667
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_21_macmillan",
+      "title": "21 - The Boy who was Saved by Thoughts",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_21_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_21_macmillan.txt",
+      "size_kb": 4133
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_23_macmillan",
+      "title": "23 - The Boy who Overcame the Giants",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_23_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_23_macmillan.txt",
+      "size_kb": 4555
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_22_macmillan",
+      "title": "22 - The Song-Bird and the Healing Waters",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_22_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_22_macmillan.txt",
+      "size_kb": 3626
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_19_macmillan",
+      "title": "19 - The Giant with the Grey Feathers",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_19_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_19_macmillan.txt",
+      "size_kb": 5665
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_26_macmillan",
+      "title": "26 - The Boy in the Land of Shadows",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_26_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_26_macmillan.txt",
+      "size_kb": 5777
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_24_macmillan",
+      "title": "24 - The Youth and the Dog-Dance",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_24_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_24_macmillan.txt",
+      "size_kb": 5432
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_25_macmillan",
+      "title": "25 - Sparrow's Search for the Rain",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_25_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_25_macmillan.txt",
+      "size_kb": 4901
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_05_afanasyev",
+      "title": "05 - Мизгирь",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_05_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_05_afanasyev.txt",
+      "size_kb": 1399
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_01_afanasyev",
+      "title": "01 - Кочет и курица",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_01_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_01_afanasyev.txt",
+      "size_kb": 880
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_02_afanasyev",
+      "title": "02 - Волк",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_02_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_02_afanasyev.txt",
+      "size_kb": 695
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_04_afanasyev",
+      "title": "04 - Волк и коза",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_04_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_04_afanasyev.txt",
+      "size_kb": 2794
+    },
+    {
+      "id": "swanhilde_1901_librivox_swanhilde_09_hauff",
+      "title": "09 - The Stranger's Story",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/swanhilde_1901_librivox_swanhilde_09_hauff.mp3",
+      "text": "en_fairy_tales/swanhilde_1901_librivox_swanhilde_09_hauff.txt",
+      "size_kb": 6818
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_03_afanasyev",
+      "title": "03 - Кот, петух и лиса",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_03_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_03_afanasyev.txt",
+      "size_kb": 1533
+    },
+    {
+      "id": "swanhilde_1901_librivox_swanhilde_10_hauff",
+      "title": "10 - The Boy and the Treasures of the Old Witch",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/swanhilde_1901_librivox_swanhilde_10_hauff.mp3",
+      "text": "en_fairy_tales/swanhilde_1901_librivox_swanhilde_10_hauff.txt",
+      "size_kb": 8017
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_06_afanasyev",
+      "title": "06 - Иван-дурак",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_06_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_06_afanasyev.txt",
+      "size_kb": 3869
+    },
+    {
+      "id": "russianfairytales2_2103_librivox_russianfairytales2_07_afanasyev",
+      "title": "07 - Не любо - не слушай",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_07_afanasyev.mp3",
+      "text": "en_fairy_tales/russianfairytales2_2103_librivox_russianfairytales2_07_afanasyev.txt",
+      "size_kb": 2961
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_08_macmillan",
+      "title": "08 - The Boy of the Red Twilight Sky",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_08_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_08_macmillan.txt",
+      "size_kb": 4779
+    },
+    {
+      "id": "canadianfairytales_1605_librivox_canadianfairytales_20_macmillan",
+      "title": "20 - The Cruel Stepmother",
+      "genre": "en_fairy_tales",
+      "audio": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_20_macmillan.mp3",
+      "text": "en_fairy_tales/canadianfairytales_1605_librivox_canadianfairytales_20_macmillan.txt",
+      "size_kb": 4590
     }
   ]
 }

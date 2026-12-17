@@ -5,6 +5,11 @@
       "id": "en_nursery_rhymes",
       "title": "English Nursery Rhymes",
       "count": 45
+    },
+    {
+      "id": "en_poems",
+      "title": "English Kids Poems",
+      "count": 45
     }
   ],
   "tracks": [
@@ -367,6 +372,366 @@
       "audio": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_36_cory.mp3",
       "text": "en_nursery_rhymes/pussbootsjrmothergoose_2403_librivox_pussinbootsjrmothergoose_36_cory.txt",
       "size_kb": 1528
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_02_stevenso",
+      "title": "02 - Singing, Looking Forward, A Good Play, Where Go the Boats?, Auntie's Skirts",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_02_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_02_stevenso.txt",
+      "size_kb": 1145
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_01_stevenso",
+      "title": "01 - Bed in Summer, A Thought, At the Sea-Side, Young Night-Thought, Whole Duty of Children, Rain, Pirate Story, Foreign Lands, Windy Nights, Travel",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_01_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_01_stevenso.txt",
+      "size_kb": 3039
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_00_stevenso",
+      "title": "00 - DEDICATION -- To Alison Cunningham",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_00_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_00_stevenso.txt",
+      "size_kb": 682
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_04_stevenso",
+      "title": "04 - Escape at Bedtime, Marching Song, The Cow, Happy Thought, The Wind",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_04_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_04_stevenso.txt",
+      "size_kb": 1676
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_03_stevenso",
+      "title": "03 - The Land of Counterpane, The Land of Nod, My Shadow, System, A Good Boy",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_03_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_03_stevenso.txt",
+      "size_kb": 1970
+    },
+    {
+      "id": "childs_garden_verses_librivox_cgv_4_stevenson",
+      "title": "04 - Envoys",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_verses_librivox_cgv_4_stevenson.mp3",
+      "text": "en_poems/childs_garden_verses_librivox_cgv_4_stevenson.txt",
+      "size_kb": 4032
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_05_stevenso",
+      "title": "05 - Keepsake Mill, Good and Bad Children, Foreign Children, The Sun Travels, The Lamplighter",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_05_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_05_stevenso.txt",
+      "size_kb": 2535
+    },
+    {
+      "id": "childs_garden_verses_librivox_cgv_3_stevenson",
+      "title": "03 - Garden Days",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_verses_librivox_cgv_3_stevenson.mp3",
+      "text": "en_poems/childs_garden_verses_librivox_cgv_3_stevenson.txt",
+      "size_kb": 5395
+    },
+    {
+      "id": "childs_garden_verses_librivox_cgv_2_stevenson",
+      "title": "02 - The Child Alone",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_verses_librivox_cgv_2_stevenson.mp3",
+      "text": "en_poems/childs_garden_verses_librivox_cgv_2_stevenson.txt",
+      "size_kb": 6902
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_06_stevenso",
+      "title": "06 - My Bed is a Boat, The Moon, The Swing, Time to Rise, Looking-Glass River",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_06_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_06_stevenso.txt",
+      "size_kb": 1575
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_12_stevenso",
+      "title": "12 - GARDEN DAYS -- The Dumb Soldier, Autumn Fires, The Gardener, Historical Associations",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_12_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_12_stevenso.txt",
+      "size_kb": 1861
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_08_stevenso",
+      "title": "08 - North-West Passage Parts 1 - 3 (Good Night, Shadow March, In Port)",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_08_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_08_stevenso.txt",
+      "size_kb": 1088
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_09_stevenso",
+      "title": "09 - THE CHILD ALONE -- The Unseen Playmate, My Ship and I, My Kingdom, Picture-Books in Winter",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_09_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_09_stevenso.txt",
+      "size_kb": 2175
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_10_stevenso",
+      "title": "10 - THE CHILD ALONE -- My Treasures, Block City, The Land of Story-Books, Armies in the Fire, The Little Land",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_10_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_10_stevenso.txt",
+      "size_kb": 3384
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_07_stevenso",
+      "title": "07 - Fairy Bread, From a Railway Carriage, Winter-Time, The Hayloft, Farewell to the Farm",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_07_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_07_stevenso.txt",
+      "size_kb": 1805
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_11_stevenso",
+      "title": "11 - GARDEN DAYS -- Night and Day, Nest Eggs, The Flowers, Summer Sun",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_11_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_11_stevenso.txt",
+      "size_kb": 2344
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_1_herford",
+      "title": "01 - Winter and Summer, Rain, The Shadow Kitten",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_1_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_1_herford.txt",
+      "size_kb": 846
+    },
+    {
+      "id": "childs_garden_of_verses_1503_librivox_childsgardenofverses_13_stevenso",
+      "title": "13 - ENVOYS -- To Willie and Henrietta, To My Mother, To Auntie, To Minnie, To My Name-Child, To Any Reader",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_13_stevenso.mp3",
+      "text": "en_poems/childs_garden_of_verses_1503_librivox_childsgardenofverses_13_stevenso.txt",
+      "size_kb": 3173
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_5_herford",
+      "title": "05 - Foreign Kittens, The Joy Ride, Facilis Ascensus",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_5_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_5_herford.txt",
+      "size_kb": 847
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_2_herford",
+      "title": "02 - Education, A Thought, The Lion",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_2_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_2_herford.txt",
+      "size_kb": 667
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_3_herford",
+      "title": "03 - The Milk Jug, Happy Thought, Kitten's Night Thought",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_3_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_3_herford.txt",
+      "size_kb": 784
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_7_herford",
+      "title": "07 - The Moon, The Golden Cat, An Inquiry",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_7_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_7_herford.txt",
+      "size_kb": 864
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_4_herford",
+      "title": "04 - The Puncture, Good and Bad Kittens, Anticipation",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_4_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_4_herford.txt",
+      "size_kb": 923
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_6_herford",
+      "title": "06 - The Whole Duty of Kittens, The Outing, The Puppy",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_6_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_6_herford.txt",
+      "size_kb": 1024
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_8_herford",
+      "title": "08 - The Kitten's Fancy, In Darkest Africa, The Dog",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_8_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_8_herford.txt",
+      "size_kb": 1252
+    },
+    {
+      "id": "kittensgardenofverses_1412_librivox_kittensgardenofverses_9_herford",
+      "title": "09 - The Game",
+      "genre": "en_poems",
+      "audio": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_9_herford.mp3",
+      "text": "en_poems/kittensgardenofverses_1412_librivox_kittensgardenofverses_9_herford.txt",
+      "size_kb": 458
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_01_stevenson",
+      "title": "01 - Bed in Summer",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_01_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_01_stevenson.txt",
+      "size_kb": 660
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_04_stevenson",
+      "title": "04 - Farewell to the Farm",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_04_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_04_stevenson.txt",
+      "size_kb": 529
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_05_stevenson",
+      "title": "05 - The Land of Counterpane",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_05_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_05_stevenson.txt",
+      "size_kb": 741
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_06_stevenson",
+      "title": "06 - Fairy Bread",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_06_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_06_stevenson.txt",
+      "size_kb": 338
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_02_stevenson",
+      "title": "02 - Young Night Thought",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_02_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_02_stevenson.txt",
+      "size_kb": 531
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_07_stevenson",
+      "title": "07 - Escape at Bedtime",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_07_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_07_stevenson.txt",
+      "size_kb": 558
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_03_stevenson",
+      "title": "03 - Pirate Story",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_03_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_03_stevenson.txt",
+      "size_kb": 499
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_08_stevenson",
+      "title": "08 - A Good Play",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_08_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_08_stevenson.txt",
+      "size_kb": 704
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_10_stevenson",
+      "title": "10 - Where Go the Boats",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_10_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_10_stevenson.txt",
+      "size_kb": 573
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_09_stevenson",
+      "title": "09 - Marching Song",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_09_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_09_stevenson.txt",
+      "size_kb": 608
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_12_stevenson",
+      "title": "12 - Auntie's Skirts",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_12_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_12_stevenson.txt",
+      "size_kb": 349
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_11_stevenson",
+      "title": "11 - The Hayloft",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_11_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_11_stevenson.txt",
+      "size_kb": 512
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_13_stevenson",
+      "title": "13 - The Moon",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_13_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_13_stevenson.txt",
+      "size_kb": 555
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_15_stevenson",
+      "title": "15 - Foreign Lands",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_15_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_15_stevenson.txt",
+      "size_kb": 612
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_16_stevenson",
+      "title": "16 - System",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_16_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_16_stevenson.txt",
+      "size_kb": 387
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_17_stevenson",
+      "title": "17 - At the Seaside",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_17_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_17_stevenson.txt",
+      "size_kb": 378
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_18_stevenson",
+      "title": "18 - Happy Thought",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_18_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_18_stevenson.txt",
+      "size_kb": 300
+    },
+    {
+      "id": "childsgardenofverses3_2103_librivox_childsgardenofverses_14_stevenson",
+      "title": "14 - The Cow",
+      "genre": "en_poems",
+      "audio": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_14_stevenson.mp3",
+      "text": "en_poems/childsgardenofverses3_2103_librivox_childsgardenofverses_14_stevenson.txt",
+      "size_kb": 551
+    },
+    {
+      "id": "childs_garden_verses_librivox_cgv_1_stevenson",
+      "title": "01 - A Child's Garden of Verses",
+      "genre": "en_poems",
+      "audio": "en_poems/childs_garden_verses_librivox_cgv_1_stevenson.mp3",
+      "text": "en_poems/childs_garden_verses_librivox_cgv_1_stevenson.txt",
+      "size_kb": 19232
     }
   ]
 }
